@@ -1,0 +1,384 @@
+content="width=device-width, initial-scale=1">
+  <title>Suhail Dum Biryani | Dum Biryani, Grill, BBQ, Pizza and More</title>
+  <meta name="description" content="Suhail Dum Biryani: slow-cooked dum biryani and a multi-cuisine menu with grill, BBQ, pizza, burgers, sides and drinks.">
+  <meta name="theme-color" content="#070605">
+  <meta property="og:title" content="Suhail Dum Biryani">
+  <meta property="og:description" content="Slow-cooked dum biryani and a multi-cuisine menu.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://mohamedsuhailaidsmamse26-web.github.io/Suhail-Dum-Biryani/chef-suhail.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;600;800&family=Playfair+Display:ital,wght@0,600;0,800;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="is-loading">
+  <a class="skip-link" href="#menu">Skip to menu</a>
+
+  <!-- ===== 1. LOADER ===== -->
+  <div id="loader" role="status" aria-live="polite">
+    <div class="loader-inner">
+      <p class="loader-tag">SLOW COOKED. SEALED. SERVED.</p>
+      <h2 class="loader-title"><span>SUHAIL</span> <span>DUM BIRYANI</span></h2>
+      <div class="loader-bar"><span id="loaderFill"></span></div>
+      <p class="loader-count"><span id="loaderCount">0</span>%</p>
+    </div>
+  </div>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header" id="siteHeader">
+    <a href="#home" class="brand" aria-label="Suhail Dum Biryani home">
+      <span class="brand-mark" aria-hidden="true">S</span>
+      <span class="brand-text">SUHAIL<small>DUM BIRYANI</small></span>
+    </a>
+
+    <nav id="siteNav" class="site-nav" aria-label="Main navigation">
+      <a href="#signature">Signature</a>
+      <a href="#menu">Menu</a>
+      <a href="#story">Our Story</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Location</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="cart-btn" id="cartOpen" type="button" aria-label="Open cart">
+        <i data-lucide="shopping-bag" aria-hidden="true"></i>
+        <span class="cart-count" id="cartCount" aria-live="polite">0</span>
+      </button>
+      <a class="btn btn-gold btn-small header-order" href="#menu">ORDER NOW</a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Toggle menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== 2. HERO ===== -->
+    <section id="home" class="hero">
+      <canvas id="heroCanvas" aria-hidden="true"></canvas>
+      <div class="hero-shade" aria-hidden="true"></div>
+
+      <div class="hero-copy">
+        <p class="eyebrow reveal">DUM COOKED &bull; MULTI-CUISINE &bull; MADE TO ORDER</p>
+        <h1 class="hero-title" aria-label="Suhail Dum Biryani">
+          <span class="line"><span class="line-inner">SUHAIL</span></span>
+          <span class="line"><span class="line-inner gold">DUM BIRYANI</span></span>
+        </h1>
+        <p class="hero-sub reveal">Slow-cooked, sealed and served hot. Biryani, grill, BBQ, pizza, burgers and more from one kitchen.</p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-gold" href="#menu">Order Now</a>
+          <a class="btn btn-ghost" href="#signature">Signature Dishes</a>
+        </div>
+      </div>
+
+      <ul class="hero-points reveal">
+        <li><i data-lucide="flame" aria-hidden="true"></i><span>Dum cooked</span></li>
+        <li><i data-lucide="chef-hat" aria-hidden="true"></i><span>Made to order</span></li>
+        <li><i data-lucide="utensils" aria-hidden="true"></i><span>7 menu categories</span></li>
+      </ul>
+
+      <p class="scroll-hint" aria-hidden="true">SCROLL <span></span></p>
+    </section>
+
+    <!-- ===== 3. SIGNATURE DISHES (cinematic showcase) ===== -->
+    <section id="signature" class="showcase" aria-label="Signature dishes">
+      <div class="stage" id="stage">
+        <canvas id="embersCanvas" aria-hidden="true"></canvas>
+        <div class="stage-glow" aria-hidden="true"></div>
+
+        <p class="stage-label">SIGNATURE DISHES</p>
+
+        <article class="dish-slide is-active" data-index="0">
+          <div class="dish-meta">
+            <span class="dish-num">01</span>
+            <h3 class="dish-name">Chicken Dum Biryani</h3>
+            <span class="dish-tag">SIGNATURE</span>
+            <p class="dish-desc">Long-grain rice and marinated chicken, sealed and slow cooked on dum with whole spices.</p>
+            <div class="dish-buy">
+              <span class="dish-price">&#8377;349</span>
+              <button class="btn btn-gold btn-small" type="button" data-add="chicken-dum-biryani">Add to cart</button>
+            </div>
+          </div>
+          <figure class="dish-photo">
+            <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=1000&q=80" alt="Chicken dum biryani" width="1000" height="750" decoding="async">
+          </figure>
+          <p class="dish-giant" aria-hidden="true">BIRYANI</p>
+        </article>
+
+        <article class="dish-slide" data-index="1">
+          <div class="dish-meta">
+            <span class="dish-num">02</span>
+            <h3 class="dish-name">Margherita Pizza</h3>
+            <span class="dish-tag">PIZZA</span>
+            <p class="dish-desc">A classic base with tomato sauce, melted mozzarella and fresh basil.</p>
+            <div class="dish-buy">
+              <span class="dish-price">&#8377;299</span>
+              <button class="btn btn-gold btn-small" type="button" data-add="margherita-pizza">Add to cart</button>
+            </div>
+          </div>
+          <figure class="dish-photo">
+            <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=1000&q=80" alt="Margherita pizza" width="1000" height="750" loading="lazy" decoding="async">
+          </figure>
+          <p class="dish-giant" aria-hidden="true">PIZZA</p>
+        </article>
+
+        <article class="dish-slide" data-index="2">
+          <div class="dish-meta">
+            <span class="dish-num">03</span>
+            <h3 class="dish-name">Smash Chicken Burger</h3>
+            <span class="dish-tag">BURGER</span>
+            <p class="dish-desc">A juicy chicken patty, melted cheese, crisp lettuce and house sauce in a toasted bun.</p>
+            <div class="dish-buy">
+              <span class="dish-price">&#8377;199</span>
+              <button class="btn btn-gold btn-small" type="button" data-add="smash-chicken-burger">Add to cart</button>
+            </div>
+          </div>
+          <figure class="dish-photo">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1000&q=80" alt="Chicken burger" width="1000" height="750" loading="lazy" decoding="async">
+          </figure>
+          <p class="dish-giant" aria-hidden="true">BURGER</p>
+        </article>
+
+        <article class="dish-slide" data-index="3">
+          <div class="dish-meta">
+            <span class="dish-num">04</span>
+            <h3 class="dish-name">Grilled Chicken Platter</h3>
+            <span class="dish-tag">GRILL</span>
+            <p class="dish-desc">Marinated chicken grilled over high heat, served with salad and mint chutney.</p>
+            <div class="dish-buy">
+              <span class="dish-price">&#8377;449</span>
+              <button class="btn btn-gold btn-small" type="button" data-add="grilled-chicken-platter">Add to cart</button>
+            </div>
+          </div>
+          <figure class="dish-photo">
+            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=80" alt="Grilled chicken skewers" width="1000" height="750" loading="lazy" decoding="async">
+          </figure>
+          <p class="dish-giant" aria-hidden="true">GRILL</p>
+        </article>
+
+        <article class="dish-slide" data-index="4">
+          <div class="dish-meta">
+            <span class="dish-num">05</span>
+            <h3 class="dish-name">BBQ Chicken Wings</h3>
+            <span class="dish-tag">BBQ</span>
+            <p class="dish-desc">Sticky, smoky barbecue glaze on crisp-edged wings, finished with sesame.</p>
+            <div class="dish-buy">
+              <span class="dish-price">&#8377;349</span>
+              <button class="btn btn-gold btn-small" type="button" data-add="bbq-chicken-wings">Add to cart</button>
+            </div>
+          </div>
+          <figure class="dish-photo">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1000&q=80" alt="Barbecue dish" width="1000" height="750" loading="lazy" decoding="async">
+          </figure>
+          <p class="dish-giant" aria-hidden="true">BBQ</p>
+        </article>
+
+        <ol class="stage-dots" id="stageDots" aria-label="Choose a signature dish">
+          <li><button type="button" class="dot is-active" data-dot="0" aria-label="Show Chicken Dum Biryani"></button></li>
+          <li><button type="button" class="dot" data-dot="1" aria-label="Show Margherita Pizza"></button></li>
+          <li><button type="button" class="dot" data-dot="2" aria-label="Show Smash Chicken Burger"></button></li>
+          <li><button type="button" class="dot" data-dot="3" aria-label="Show Grilled Chicken Platter"></button></li>
+          <li><button type="button" class="dot" data-dot="4" aria-label="Show BBQ Chicken Wings"></button></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== 4 to 6. MENU ===== -->
+    <section id="menu" class="section">
+      <div class="section-head">
+        <p class="eyebrow">THE MENU</p>
+        <h2 class="section-title split">OUR FULL MENU</h2>
+        <p class="section-lead">Choose a category, add your favourites and review your cart before checkout.</p>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="Menu categories">
+        <button type="button" class="chip is-active" data-filter="all">All</button>
+        <button type="button" class="chip" data-filter="biryani">Biryani</button>
+        <button type="button" class="chip" data-filter="pizza">Pizza</button>
+        <button type="button" class="chip" data-filter="burgers">Burgers</button>
+        <button type="button" class="chip" data-filter="grill">Grill</button>
+        <button type="button" class="chip" data-filter="bbq">BBQ</button>
+        <button type="button" class="chip" data-filter="sides">Sides</button>
+        <button type="button" class="chip" data-filter="drinks">Drinks</button>
+      </div>
+
+      <p class="result-count" id="resultCount" aria-live="polite"></p>
+      <div class="menu-grid" id="menuGrid"></div>
+      <p class="menu-note">Sample menu and prices for this demo. The restaurant can update them at any time.</p>
+    </section>
+
+    <!-- ===== 8. ABOUT ===== -->
+    <section id="story" class="section story">
+      <div class="story-text">
+        <p class="eyebrow">OUR STORY</p>
+        <h2 class="section-title split">COOKED ON DUM, SERVED WITH CARE</h2>
+        <p class="story-copy reveal-scroll">Dum cooking is simple in idea and patient in practice. The pot is sealed so the rice, meat and spices cook together in their own steam, and every grain carries the flavour.</p>
+        <p class="story-copy reveal-scroll">Beyond biryani, our kitchen also serves grill, BBQ, pizza, burgers, sides and drinks, so a whole table can order what it loves from one place.</p>
+        <ul class="story-points">
+          <li class="reveal-scroll"><i data-lucide="flame" aria-hidden="true"></i><div><h3>Slow dum cooking</h3><p>Sealed pots and patient heat for deep flavour.</p></div></li>
+          <li class="reveal-scroll"><i data-lucide="chef-hat" aria-hidden="true"></i><div><h3>Made to order</h3><p>Every order is prepared when you place it.</p></div></li>
+          <li class="reveal-scroll"><i data-lucide="utensils" aria-hidden="true"></i><div><h3>One kitchen, many cuisines</h3><p>Biryani, grill, BBQ, pizza, burgers and more.</p></div></li>
+        </ul>
+      </div>
+      <figure class="story-visual reveal-scroll">
+        <img src="chef-suhail.jpg" alt="Chef in a black uniform with arms crossed beside a copper pot of biryani, in front of the Suhail Dum Biryani sign" width="1097" height="1200" loading="lazy" decoding="async">
+        <figcaption>Suhail Dum Biryani: the art of authentic taste</figcaption>
+      </figure>
+    </section>
+
+    <!-- ===== 9. REVIEWS ===== -->
+    <section id="reviews" class="section">
+      <div class="section-head">
+        <p class="eyebrow">REVIEWS</p>
+        <h2 class="section-title split">WHAT GUESTS SAY</h2>
+        <p class="section-lead sample-flag">Sample reviews for this demo. Replace them with real customer reviews before launch.</p>
+      </div>
+      <div class="reviews-grid">
+        <article class="review-card reveal-scroll">
+          <span class="stars" role="img" aria-label="5 out of 5 stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <p>"The biryani was fragrant and the rice was perfectly cooked. The portion was generous."</p>
+          <p class="reviewer">Sample reviewer A</p>
+        </article>
+        <article class="review-card reveal-scroll">
+          <span class="stars" role="img" aria-label="5 out of 5 stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></span>
+          <p>"Ordering was easy and the food arrived hot. The grill platter was a great choice for sharing."</p>
+          <p class="reviewer">Sample reviewer B</p>
+        </article>
+        <article class="review-card reveal-scroll">
+          <span class="stars" role="img" aria-label="4 out of 5 stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star" class="off"></i></span>
+          <p>"Loved having pizza and biryani on the same menu. Perfect when everyone wants something different."</p>
+          <p class="reviewer">Sample reviewer C</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== 10. CONTACT & LOCATION ===== -->
+    <section id="contact" class="section contact">
+      <div class="contact-info">
+        <p class="eyebrow">VISIT US</p>
+        <h2 class="section-title split">CONTACT &amp; LOCATION</h2>
+        <ul class="contact-list" id="contactList"></ul>
+        <a class="btn btn-gold" id="directionsBtn" href="#contact" target="_blank" rel="noopener noreferrer">Get Directions</a>
+      </div>
+      <div class="map-wrap" id="mapWrap"></div>
+    </section>
+  </main>
+
+  <!-- ===== 11. FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <a href="#home" class="brand" aria-label="Suhail Dum Biryani home">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span class="brand-text">SUHAIL<small>DUM BIRYANI</small></span>
+      </a>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#signature">Signature</a>
+        <a href="#menu">Menu</a>
+        <a href="#story">Our Story</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Location</a>
+      </nav>
+    </div>
+    <p class="footer-note">Demo website. Orders placed here are not real and no payment is taken. Menu, prices and reviews are sample content.</p>
+    <p class="footer-copy">&copy; 2026 Suhail Dum Biryani. All rights reserved.</p>
+  </footer>
+
+  <!-- ===== 6. CART DRAWER ===== -->
+  <div class="backdrop" id="backdrop" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true" tabindex="-1">
+    <div class="cart-head">
+      <h2>Your Cart</h2>
+      <button type="button" class="icon-btn" id="cartClose" aria-label="Close cart"><i data-lucide="x" aria-hidden="true"></i></button>
+    </div>
+
+    <p class="cart-empty" id="cartEmpty">Your cart is empty. Add something delicious from the menu.</p>
+    <ul class="cart-items" id="cartItems"></ul>
+
+    <div class="cart-summary" id="cartSummary">
+      <dl>
+        <div><dt>Subtotal</dt><dd id="sumSubtotal">&#8377;0</dd></div>
+        <div><dt>GST (5%)</dt><dd id="sumGst">&#8377;0</dd></div>
+        <div><dt>Delivery</dt><dd id="sumDelivery">&#8377;0</dd></div>
+        <div class="total"><dt>Total</dt><dd id="sumTotal">&#8377;0</dd></div>
+      </dl>
+      <p class="delivery-hint" id="deliveryHint"></p>
+      <button type="button" class="btn btn-gold btn-block" id="checkoutBtn">Proceed to checkout</button>
+      <button type="button" class="link-btn" id="clearCart">Clear cart</button>
+    </div>
+  </aside>
+
+  <!-- ===== 7. CHECKOUT ===== -->
+  <div class="modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle" aria-hidden="true">
+    <div class="modal-card" tabindex="-1">
+      <button type="button" class="icon-btn modal-close" id="checkoutClose" aria-label="Close checkout"><i data-lucide="x" aria-hidden="true"></i></button>
+      <h2 id="checkoutTitle">Checkout</h2>
+      <p class="demo-note"><strong>Demo checkout.</strong> No real payment is taken and no real order is sent.</p>
+
+      <form id="checkoutForm" novalidate>
+        <div class="field">
+          <label for="custName">Full name</label>
+          <input id="custName" name="name" type="text" autocomplete="name" required minlength="2" maxlength="60">
+          <p class="field-error" id="errName" role="alert"></p>
+        </div>
+
+        <div class="field">
+          <label for="custPhone">Mobile number</label>
+          <input id="custPhone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-digit number" maxlength="14" required>
+          <p class="field-error" id="errPhone" role="alert"></p>
+        </div>
+
+        <fieldset class="field">
+          <legend>Order type</legend>
+          <div class="radio-row">
+            <label class="radio"><input type="radio" name="orderType" value="delivery" checked><span>Delivery</span></label>
+            <label class="radio"><input type="radio" name="orderType" value="pickup"><span>Pickup</span></label>
+          </div>
+        </fieldset>
+
+        <div class="field" id="addressField">
+          <label for="custAddress">Delivery address</label>
+          <textarea id="custAddress" name="address" rows="3" autocomplete="street-address" maxlength="200"></textarea>
+          <p class="field-error" id="errAddress" role="alert"></p>
+        </div>
+
+        <div class="field">
+          <label for="custNote">Note for the kitchen <span class="optional">(optional)</span></label>
+          <textarea id="custNote" name="note" rows="2" maxlength="150"></textarea>
+        </div>
+
+        <div class="checkout-summary" id="checkoutSummary"></div>
+
+        <p class="demo-note small">Payment: this demo does not collect any payment details.</p>
+        <button type="submit" class="btn btn-gold btn-block">Place demo order</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===== ORDER CONFIRMATION ===== -->
+  <div class="modal" id="confirmModal" role="dialog" aria-modal="true" aria-labelledby="confirmTitle" aria-hidden="true">
+    <div class="modal-card confirm-card" tabindex="-1">
+      <span class="confirm-icon" aria-hidden="true"><i data-lucide="check"></i></span>
+      <h2 id="confirmTitle">Demo order confirmed</h2>
+      <p class="confirm-id">Order ID: <strong id="confirmId"></strong></p>
+      <p id="confirmMessage" class="confirm-message"></p>
+      <div class="checkout-summary" id="confirmSummary"></div>
+      <p class="demo-note small">This was a demonstration. No payment was taken and the kitchen has not received an order.</p>
+      <button type="button" class="btn btn-gold btn-block" id="confirmClose">Back to menu</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript><p class="noscript">Please enable JavaScript to browse the menu and use the cart.</p></noscript>
+
+  <!-- Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
