@@ -26,7 +26,7 @@
     if (index >= parts.length) return;
     var name = parts[index++];
     var tag = document.createElement('script');
-    tag.src = name;
+    tag.src = name + '?v=14';
     tag.onload = next;
     tag.onerror = function () { fail(name); };
     document.body.appendChild(tag);
