@@ -206,7 +206,7 @@
       state.portrait = w / h < 1.05;
       if (state.portrait) {
         camera.position.set(0, 2.2, 11.5);
-        group.position.set(0, 0.8, 0);
+        group.position.set(0, 2.3, 0);
       } else {
         camera.position.set(0, 1.4, 9.5);
         group.position.set(3.0, -1.5, 0);
