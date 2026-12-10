@@ -81,7 +81,13 @@
 
     var profile = [[0, 0], [0.9, 0], [1.3, 0.18], [1.7, 0.75], [1.88, 1.35], [1.8, 1.9], [1.62, 2.12], [1.66, 2.22], [1.52, 2.26], [1.5, 2.1], [1.66, 1.85], [1.74, 1.35], [1.58, 0.8], [1.2, 0.3], [0.8, 0.12], [0, 0.12]]
       .map(function (p) { return new THREE.Vector2(p[0], p[1]); });
-    var copper = new THREE.MeshPhongMaterial({ color: 0xb87333, specular: 0xffd9a0, shininess: 95, side: THREE.DoubleSide });
+    var copper = new THREE.MeshPhongMaterial({
+  color: 0xbfc5cc,
+  specular: 0xffffff,
+  shininess: 150,
+  metalness: 0.85,
+  side: THREE.DoubleSide
+});
     var pot = new THREE.Mesh(new THREE.LatheGeometry(profile, 56), copper);
     group.add(pot);
 
