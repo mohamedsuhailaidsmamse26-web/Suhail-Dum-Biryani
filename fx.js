@@ -190,7 +190,7 @@
       group.rotation.y = t * 0.28 + tilt.x * 0.5;
       group.rotation.x = tilt.y * 0.12;
       pot.position.y = Math.sin(t * 0.9) * 0.06;
-      group.scale.setScalar(Math.max(0.0001, state.intro * (state.portrait ? 0.95 : 1.1)));
+      group.scale.setScalar(Math.max(0.0001, state.intro * (state.portrait ? 0.58 : 0.85)));
       steam.update(dt, t);
       sparks.update(dt, t);
       renderer.render(scene, camera);
